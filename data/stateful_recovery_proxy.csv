@@ -1,0 +1,241 @@
+tag,seed,readiness,arm,method,assumed_efficacy,observed_windows,actions,attack_actions,benign_actions,verified_attack_actions,verified_fraction_of_attack_actions,mean_verified_seconds,unresolved_or_expired,mean_service_proxy,mean_simulated_score,dataset
+rf,42,False,diagnostic_simulated_proxy,none,0.5,3634,0,0,0,0,0.0,,0,1.0,0.2911379664687732,DataSense
+rf,42,False,diagnostic_simulated_proxy,none,0.9,3634,0,0,0,0,0.0,,0,1.0,0.2911379664687732,DataSense
+rf,42,False,diagnostic_simulated_proxy,rules,0.5,3634,218,218,0,98,0.4495412844036697,30.0,76,0.9881397908640625,0.2589168066270642,DataSense
+rf,42,False,diagnostic_simulated_proxy,rules,0.9,3634,236,236,0,188,0.7966101694915254,30.0,42,0.9873692900385258,0.2288718045446789,DataSense
+rf,42,False,diagnostic_simulated_proxy,classical,0.5,3634,218,218,0,96,0.4403669724770642,30.0,78,0.9881673087506884,0.2572118373732566,DataSense
+rf,42,False,diagnostic_simulated_proxy,classical,0.9,3634,231,231,0,184,0.7965367965367965,30.0,37,0.9876169510181626,0.2294114611603657,DataSense
+rf,42,False,diagnostic_simulated_proxy,qaoa,0.5,3634,218,218,0,96,0.4403669724770642,30.0,78,0.9881673087506884,0.2572118373732566,DataSense
+rf,42,False,diagnostic_simulated_proxy,qaoa,0.9,3634,231,231,0,184,0.7965367965367965,30.0,37,0.9876169510181626,0.2294114611603657,DataSense
+rf,43,False,diagnostic_simulated_proxy,none,0.5,3634,0,0,0,0,0.0,,0,1.0,0.3110133236212639,DataSense
+rf,43,False,diagnostic_simulated_proxy,none,0.9,3634,0,0,0,0,0.0,,0,1.0,0.3110133236212639,DataSense
+rf,43,False,diagnostic_simulated_proxy,rules,0.5,3634,236,236,0,98,0.4152542372881356,30.0,92,0.9872317006053944,0.2766061818286307,DataSense
+rf,43,False,diagnostic_simulated_proxy,rules,0.9,3634,253,253,0,197,0.7786561264822134,30.0,45,0.9863786461199784,0.2403320141952475,DataSense
+rf,43,False,diagnostic_simulated_proxy,classical,0.5,3634,233,233,0,101,0.4334763948497854,30.0,87,0.9874518436984052,0.2760338111006621,DataSense
+rf,43,False,diagnostic_simulated_proxy,classical,0.9,3634,248,248,0,188,0.7580645161290323,30.0,45,0.9865712713263628,0.24234309669109,DataSense
+rf,43,False,diagnostic_simulated_proxy,qaoa,0.5,3634,231,231,0,101,0.4372294372294372,30.0,85,0.987534397358284,0.2759778903448602,DataSense
+rf,43,False,diagnostic_simulated_proxy,qaoa,0.9,3634,248,248,0,188,0.7580645161290323,30.0,45,0.9865712713263628,0.24234309669109,DataSense
+rf,44,False,diagnostic_simulated_proxy,none,0.5,3634,0,0,0,0,0.0,,0,1.0,0.296176572761295,DataSense
+rf,44,False,diagnostic_simulated_proxy,none,0.9,3634,0,0,0,0,0.0,,0,1.0,0.296176572761295,DataSense
+rf,44,False,diagnostic_simulated_proxy,rules,0.5,3634,220,220,0,32,0.1454545454545454,32.8125,115,0.9880572372041836,0.239655156869094,DataSense
+rf,44,False,diagnostic_simulated_proxy,rules,0.9,3634,223,223,0,63,0.2825112107623318,32.857142857142854,103,0.9878921298844257,0.1931052864973149,DataSense
+rf,44,False,diagnostic_simulated_proxy,classical,0.5,3634,201,201,0,25,0.1243781094527363,37.2,111,0.9891854705558624,0.2464274761903189,DataSense
+rf,44,False,diagnostic_simulated_proxy,classical,0.9,3634,200,200,0,44,0.22,34.09090909090909,103,0.9891304347826096,0.2012615076580805,DataSense
+rf,44,False,diagnostic_simulated_proxy,qaoa,0.5,3634,201,201,0,25,0.1243781094527363,37.2,111,0.9891854705558624,0.2464274761903189,DataSense
+rf,44,False,diagnostic_simulated_proxy,qaoa,0.9,3634,200,200,0,44,0.22,34.09090909090909,103,0.9891304347826096,0.2012615076580805,DataSense
+rf,45,False,diagnostic_simulated_proxy,none,0.5,3634,0,0,0,0,0.0,,0,1.0,0.3504665819652226,DataSense
+rf,45,False,diagnostic_simulated_proxy,none,0.9,3634,0,0,0,0,0.0,,0,1.0,0.3504665819652226,DataSense
+rf,45,False,diagnostic_simulated_proxy,rules,0.5,3634,221,221,0,91,0.4117647058823529,30.0,88,0.9880572372041836,0.3140152379030756,DataSense
+rf,45,False,diagnostic_simulated_proxy,rules,0.9,3634,236,236,0,191,0.809322033898305,30.0,36,0.9873142542652724,0.2742651187650864,DataSense
+rf,45,False,diagnostic_simulated_proxy,classical,0.5,3634,221,221,0,91,0.4117647058823529,30.0,88,0.9880572372041836,0.3140152379030756,DataSense
+rf,45,False,diagnostic_simulated_proxy,classical,0.9,3634,236,236,0,191,0.809322033898305,30.0,36,0.9873142542652724,0.2742651187650864,DataSense
+rf,45,False,diagnostic_simulated_proxy,qaoa,0.5,3634,221,221,0,91,0.4117647058823529,30.0,88,0.9880572372041836,0.3139162143799356,DataSense
+rf,45,False,diagnostic_simulated_proxy,qaoa,0.9,3634,236,236,0,191,0.809322033898305,30.0,36,0.9873142542652724,0.2745252287644773,DataSense
+rf,46,False,diagnostic_simulated_proxy,none,0.5,3634,0,0,0,0,0.0,,0,1.0,0.3344498062735725,DataSense
+rf,46,False,diagnostic_simulated_proxy,none,0.9,3634,0,0,0,0,0.0,,0,1.0,0.3344498062735725,DataSense
+rf,46,False,diagnostic_simulated_proxy,rules,0.5,3634,242,242,0,125,0.5165289256198347,30.0,86,0.9869290038525046,0.2874349837852816,DataSense
+rf,46,False,diagnostic_simulated_proxy,rules,0.9,3634,253,253,0,199,0.7865612648221344,30.0,50,0.9863236103467256,0.2589418123709487,DataSense
+rf,46,False,diagnostic_simulated_proxy,classical,0.5,3634,239,239,0,120,0.502092050209205,30.0,83,0.987204182718768,0.2884743408859272,DataSense
+rf,46,False,diagnostic_simulated_proxy,classical,0.9,3634,252,252,0,195,0.7738095238095238,30.0,49,0.9864611997798576,0.2597116902750902,DataSense
+rf,46,False,diagnostic_simulated_proxy,qaoa,0.5,3634,239,239,0,120,0.502092050209205,30.0,83,0.987204182718768,0.2884743408859272,DataSense
+rf,46,False,diagnostic_simulated_proxy,qaoa,0.9,3634,252,252,0,195,0.7738095238095238,30.0,49,0.9864611997798576,0.2597116902750902,DataSense
+fed_gnn_non_iid_fedavg,42,False,diagnostic_simulated_proxy,none,0.5,3634,0,0,0,0,0.0,,0,1.0,0.3480107944942499,DataSense
+fed_gnn_non_iid_fedavg,42,False,diagnostic_simulated_proxy,none,0.9,3634,0,0,0,0,0.0,,0,1.0,0.3480107944942499,DataSense
+fed_gnn_non_iid_fedavg,42,False,diagnostic_simulated_proxy,rules,0.5,3634,238,238,0,110,0.4621848739495798,30.0,82,0.987121629058889,0.3074161561274585,DataSense
+fed_gnn_non_iid_fedavg,42,False,diagnostic_simulated_proxy,rules,0.9,3634,258,258,0,205,0.7945736434108527,30.0,43,0.986158503026968,0.2712191202992933,DataSense
+fed_gnn_non_iid_fedavg,42,False,diagnostic_simulated_proxy,classical,0.5,3634,238,238,0,110,0.4621848739495798,30.0,82,0.987121629058889,0.3074161561274585,DataSense
+fed_gnn_non_iid_fedavg,42,False,diagnostic_simulated_proxy,classical,0.9,3634,258,258,0,205,0.7945736434108527,30.0,43,0.986158503026968,0.2712191202992933,DataSense
+fed_gnn_non_iid_fedavg,42,False,diagnostic_simulated_proxy,qaoa,0.5,3634,238,238,0,110,0.4621848739495798,30.0,82,0.987121629058889,0.3074161561274585,DataSense
+fed_gnn_non_iid_fedavg,42,False,diagnostic_simulated_proxy,qaoa,0.9,3634,258,258,0,204,0.7906976744186046,30.0,44,0.986158503026968,0.271402456408003,DataSense
+fed_gnn_non_iid_fedavg,43,False,diagnostic_simulated_proxy,none,0.5,3634,0,0,0,0,0.0,,0,1.0,0.3612626661861793,DataSense
+fed_gnn_non_iid_fedavg,43,False,diagnostic_simulated_proxy,none,0.9,3634,0,0,0,0,0.0,,0,1.0,0.3612626661861793,DataSense
+fed_gnn_non_iid_fedavg,43,False,diagnostic_simulated_proxy,rules,0.5,3634,215,215,0,86,0.4,30.0,90,0.988359933957072,0.3286220061777832,DataSense
+fed_gnn_non_iid_fedavg,43,False,diagnostic_simulated_proxy,rules,0.9,3634,232,232,0,164,0.7068965517241379,30.0,57,0.9876444689047882,0.2983696310713837,DataSense
+fed_gnn_non_iid_fedavg,43,False,diagnostic_simulated_proxy,classical,0.5,3634,215,215,0,86,0.4,30.0,90,0.988359933957072,0.3286220061777832,DataSense
+fed_gnn_non_iid_fedavg,43,False,diagnostic_simulated_proxy,classical,0.9,3634,232,232,0,164,0.7068965517241379,30.0,57,0.9876444689047882,0.2983696310713837,DataSense
+fed_gnn_non_iid_fedavg,43,False,diagnostic_simulated_proxy,qaoa,0.5,3634,215,215,0,86,0.4,30.0,90,0.9883599339570722,0.3288079670600194,DataSense
+fed_gnn_non_iid_fedavg,43,False,diagnostic_simulated_proxy,qaoa,0.9,3634,232,232,0,164,0.7068965517241379,30.0,57,0.9876444689047884,0.2987361324954168,DataSense
+fed_gnn_non_iid_fedavg,44,False,diagnostic_simulated_proxy,none,0.5,3634,0,0,0,0,0.0,,0,1.0,0.3622142746564287,DataSense
+fed_gnn_non_iid_fedavg,44,False,diagnostic_simulated_proxy,none,0.9,3634,0,0,0,0,0.0,,0,1.0,0.3622142746564287,DataSense
+fed_gnn_non_iid_fedavg,44,False,diagnostic_simulated_proxy,rules,0.5,3634,212,212,0,92,0.4339622641509434,30.0,77,0.988690148596588,0.327997710099766,DataSense
+fed_gnn_non_iid_fedavg,44,False,diagnostic_simulated_proxy,rules,0.9,3634,232,232,0,177,0.7629310344827587,30.0,48,0.9876444689047882,0.2948763264692189,DataSense
+fed_gnn_non_iid_fedavg,44,False,diagnostic_simulated_proxy,classical,0.5,3634,212,212,0,92,0.4339622641509434,30.0,77,0.988690148596588,0.327997710099766,DataSense
+fed_gnn_non_iid_fedavg,44,False,diagnostic_simulated_proxy,classical,0.9,3634,232,232,0,177,0.7629310344827587,30.0,48,0.9876444689047882,0.2948763264692189,DataSense
+fed_gnn_non_iid_fedavg,44,False,diagnostic_simulated_proxy,qaoa,0.5,3634,210,210,0,93,0.4428571428571428,30.0,75,0.9886901485965884,0.3274461806496526,DataSense
+fed_gnn_non_iid_fedavg,44,False,diagnostic_simulated_proxy,qaoa,0.9,3634,229,229,0,176,0.7685589519650655,30.0,44,0.9877820583379198,0.2954295667440377,DataSense
+fed_gnn_non_iid_fedavg,45,False,diagnostic_simulated_proxy,none,0.5,3634,0,0,0,0,0.0,,0,1.0,0.3687549531570763,DataSense
+fed_gnn_non_iid_fedavg,45,False,diagnostic_simulated_proxy,none,0.9,3634,0,0,0,0,0.0,,0,1.0,0.3687549531570763,DataSense
+fed_gnn_non_iid_fedavg,45,False,diagnostic_simulated_proxy,rules,0.5,3634,173,173,0,77,0.4450867052023121,30.0,66,0.9906164006604296,0.3410287142755581,DataSense
+fed_gnn_non_iid_fedavg,45,False,diagnostic_simulated_proxy,rules,0.9,3634,179,179,0,152,0.8491620111731844,30.0,21,0.9902586681342876,0.3147051286147345,DataSense
+fed_gnn_non_iid_fedavg,45,False,diagnostic_simulated_proxy,classical,0.5,3634,173,173,0,77,0.4450867052023121,30.0,66,0.9906164006604296,0.3410287142755581,DataSense
+fed_gnn_non_iid_fedavg,45,False,diagnostic_simulated_proxy,classical,0.9,3634,179,179,0,152,0.8491620111731844,30.0,21,0.9902586681342876,0.3147051286147345,DataSense
+fed_gnn_non_iid_fedavg,45,False,diagnostic_simulated_proxy,qaoa,0.5,3634,173,173,0,77,0.4450867052023121,30.0,66,0.9906164006604296,0.3410287142755581,DataSense
+fed_gnn_non_iid_fedavg,45,False,diagnostic_simulated_proxy,qaoa,0.9,3634,179,179,0,152,0.8491620111731844,30.0,21,0.9902586681342876,0.3147051286147345,DataSense
+fed_gnn_non_iid_fedavg,46,False,diagnostic_simulated_proxy,none,0.5,3634,0,0,0,0,0.0,,0,1.0,0.3307917953948486,DataSense
+fed_gnn_non_iid_fedavg,46,False,diagnostic_simulated_proxy,none,0.9,3634,0,0,0,0,0.0,,0,1.0,0.3307917953948486,DataSense
+fed_gnn_non_iid_fedavg,46,False,diagnostic_simulated_proxy,rules,0.5,3634,174,174,0,88,0.5057471264367817,30.0,62,0.9905888827738034,0.2992360868540308,DataSense
+fed_gnn_non_iid_fedavg,46,False,diagnostic_simulated_proxy,rules,0.9,3634,177,177,0,148,0.8361581920903954,30.0,24,0.9904237754540456,0.2786466712016267,DataSense
+fed_gnn_non_iid_fedavg,46,False,diagnostic_simulated_proxy,classical,0.5,3634,174,174,0,88,0.5057471264367817,30.0,62,0.9905888827738034,0.2992360868540308,DataSense
+fed_gnn_non_iid_fedavg,46,False,diagnostic_simulated_proxy,classical,0.9,3634,177,177,0,148,0.8361581920903954,30.0,24,0.9904237754540456,0.2786466712016267,DataSense
+fed_gnn_non_iid_fedavg,46,False,diagnostic_simulated_proxy,qaoa,0.5,3634,174,174,0,88,0.5057471264367817,30.0,62,0.9905888827738034,0.2992360868540308,DataSense
+fed_gnn_non_iid_fedavg,46,False,diagnostic_simulated_proxy,qaoa,0.9,3634,177,177,0,148,0.8361581920903954,30.0,24,0.9904237754540456,0.2786466712016267,DataSense
+fed_qgnn_non_iid_fedavg_ry,42,False,diagnostic_simulated_proxy,none,0.5,3634,0,0,0,0,0.0,,0,1.0,0.3828258379986941,DataSense
+fed_qgnn_non_iid_fedavg_ry,42,False,diagnostic_simulated_proxy,none,0.9,3634,0,0,0,0,0.0,,0,1.0,0.3828258379986941,DataSense
+fed_qgnn_non_iid_fedavg_ry,42,False,diagnostic_simulated_proxy,rules,0.5,3634,248,248,0,106,0.4274193548387097,30.0,86,0.9866538249862414,0.3426263533525562,DataSense
+fed_qgnn_non_iid_fedavg_ry,42,False,diagnostic_simulated_proxy,rules,0.9,3634,269,269,0,210,0.7806691449814126,30.0,48,0.9855255916345628,0.3002980215477645,DataSense
+fed_qgnn_non_iid_fedavg_ry,42,False,diagnostic_simulated_proxy,classical,0.5,3634,248,248,0,106,0.4274193548387097,30.0,86,0.9866538249862414,0.3426263533525562,DataSense
+fed_qgnn_non_iid_fedavg_ry,42,False,diagnostic_simulated_proxy,classical,0.9,3634,269,269,0,210,0.7806691449814126,30.0,48,0.9855255916345628,0.3002980215477645,DataSense
+fed_qgnn_non_iid_fedavg_ry,42,False,diagnostic_simulated_proxy,qaoa,0.5,3634,248,248,0,106,0.4274193548387097,30.0,86,0.9866538249862414,0.3426242149293123,DataSense
+fed_qgnn_non_iid_fedavg_ry,42,False,diagnostic_simulated_proxy,qaoa,0.9,3634,269,269,0,210,0.7806691449814126,30.0,48,0.9855255916345628,0.3002978418727284,DataSense
+fed_qgnn_non_iid_fedavg_ry,43,False,diagnostic_simulated_proxy,none,0.5,3634,0,0,0,0,0.0,,0,1.0,0.3438511391805169,DataSense
+fed_qgnn_non_iid_fedavg_ry,43,False,diagnostic_simulated_proxy,none,0.9,3634,0,0,0,0,0.0,,0,1.0,0.3438511391805169,DataSense
+fed_qgnn_non_iid_fedavg_ry,43,False,diagnostic_simulated_proxy,rules,0.5,3634,247,247,0,107,0.4331983805668016,30.0,95,0.9867363786461208,0.3052752937836357,DataSense
+fed_qgnn_non_iid_fedavg_ry,43,False,diagnostic_simulated_proxy,rules,0.9,3634,264,264,0,205,0.7765151515151515,30.0,50,0.9858282883874524,0.2685055802793866,DataSense
+fed_qgnn_non_iid_fedavg_ry,43,False,diagnostic_simulated_proxy,classical,0.5,3634,247,247,0,107,0.4331983805668016,30.0,95,0.9867363786461208,0.3052752937836357,DataSense
+fed_qgnn_non_iid_fedavg_ry,43,False,diagnostic_simulated_proxy,classical,0.9,3634,264,264,0,205,0.7765151515151515,30.0,50,0.9858282883874524,0.2685055802793866,DataSense
+fed_qgnn_non_iid_fedavg_ry,43,False,diagnostic_simulated_proxy,qaoa,0.5,3634,247,247,0,107,0.4331983805668016,30.0,95,0.9867363786461208,0.3052752937836357,DataSense
+fed_qgnn_non_iid_fedavg_ry,43,False,diagnostic_simulated_proxy,qaoa,0.9,3634,264,264,0,206,0.7803030303030303,30.0,49,0.9858282883874526,0.268338818227093,DataSense
+fed_qgnn_non_iid_fedavg_ry,44,False,diagnostic_simulated_proxy,none,0.5,3634,0,0,0,0,0.0,,0,1.0,0.2171968571711257,DataSense
+fed_qgnn_non_iid_fedavg_ry,44,False,diagnostic_simulated_proxy,none,0.9,3634,0,0,0,0,0.0,,0,1.0,0.2171968571711257,DataSense
+fed_qgnn_non_iid_fedavg_ry,44,False,diagnostic_simulated_proxy,rules,0.5,3634,150,150,0,67,0.4466666666666666,30.0,57,0.99188222344524,0.1940989358654338,DataSense
+fed_qgnn_non_iid_fedavg_ry,44,False,diagnostic_simulated_proxy,rules,0.9,3634,156,156,0,124,0.7948717948717948,30.0,26,0.9915795266923504,0.1748997477139917,DataSense
+fed_qgnn_non_iid_fedavg_ry,44,False,diagnostic_simulated_proxy,classical,0.5,3634,147,147,0,66,0.4489795918367347,30.0,55,0.9920198128783716,0.193608291763187,DataSense
+fed_qgnn_non_iid_fedavg_ry,44,False,diagnostic_simulated_proxy,classical,0.9,3634,151,151,0,123,0.8145695364238411,30.0,23,0.9918271876719872,0.1752648244677346,DataSense
+fed_qgnn_non_iid_fedavg_ry,44,False,diagnostic_simulated_proxy,qaoa,0.5,3634,147,147,0,66,0.4489795918367347,30.0,55,0.9920198128783716,0.193608291763187,DataSense
+fed_qgnn_non_iid_fedavg_ry,44,False,diagnostic_simulated_proxy,qaoa,0.9,3634,151,151,0,123,0.8145695364238411,30.0,23,0.9918271876719872,0.1752648244677346,DataSense
+fed_qgnn_non_iid_fedavg_ry,45,False,diagnostic_simulated_proxy,none,0.5,3634,0,0,0,0,0.0,,0,1.0,0.2450852684337502,DataSense
+fed_qgnn_non_iid_fedavg_ry,45,False,diagnostic_simulated_proxy,none,0.9,3634,0,0,0,0,0.0,,0,1.0,0.2450852684337502,DataSense
+fed_qgnn_non_iid_fedavg_ry,45,False,diagnostic_simulated_proxy,rules,0.5,3634,149,149,0,68,0.4563758389261745,30.0,62,0.991992294991745,0.2225016406874292,DataSense
+fed_qgnn_non_iid_fedavg_ry,45,False,diagnostic_simulated_proxy,rules,0.9,3634,151,151,0,126,0.8344370860927153,30.0,20,0.9918547055586135,0.2026490302348601,DataSense
+fed_qgnn_non_iid_fedavg_ry,45,False,diagnostic_simulated_proxy,classical,0.5,3634,149,149,0,68,0.4563758389261745,30.0,62,0.991992294991745,0.2225016406874292,DataSense
+fed_qgnn_non_iid_fedavg_ry,45,False,diagnostic_simulated_proxy,classical,0.9,3634,151,151,0,126,0.8344370860927153,30.0,20,0.9918547055586135,0.2026490302348601,DataSense
+fed_qgnn_non_iid_fedavg_ry,45,False,diagnostic_simulated_proxy,qaoa,0.5,3634,149,149,0,68,0.4563758389261745,30.0,62,0.991992294991745,0.2225016406874292,DataSense
+fed_qgnn_non_iid_fedavg_ry,45,False,diagnostic_simulated_proxy,qaoa,0.9,3634,151,151,0,126,0.8344370860927153,30.0,20,0.9918547055586135,0.2026490302348601,DataSense
+fed_qgnn_non_iid_fedavg_ry,46,False,diagnostic_simulated_proxy,none,0.5,3634,0,0,0,0,0.0,,0,1.0,0.3054999830286461,DataSense
+fed_qgnn_non_iid_fedavg_ry,46,False,diagnostic_simulated_proxy,none,0.9,3634,0,0,0,0,0.0,,0,1.0,0.3054999830286461,DataSense
+fed_qgnn_non_iid_fedavg_ry,46,False,diagnostic_simulated_proxy,rules,0.5,3634,126,126,0,64,0.5079365079365079,30.0,42,0.9932030820033028,0.2805152474923693,DataSense
+fed_qgnn_non_iid_fedavg_ry,46,False,diagnostic_simulated_proxy,rules,0.9,3634,129,129,0,108,0.8372093023255814,30.0,18,0.9930654925701712,0.2641848304189632,DataSense
+fed_qgnn_non_iid_fedavg_ry,46,False,diagnostic_simulated_proxy,classical,0.5,3634,126,126,0,64,0.5079365079365079,30.0,42,0.9932030820033028,0.2805152474923693,DataSense
+fed_qgnn_non_iid_fedavg_ry,46,False,diagnostic_simulated_proxy,classical,0.9,3634,129,129,0,108,0.8372093023255814,30.0,18,0.9930654925701712,0.2641848304189632,DataSense
+fed_qgnn_non_iid_fedavg_ry,46,False,diagnostic_simulated_proxy,qaoa,0.5,3634,126,126,0,64,0.5079365079365079,30.0,42,0.9932030820033028,0.2805152474923693,DataSense
+fed_qgnn_non_iid_fedavg_ry,46,False,diagnostic_simulated_proxy,qaoa,0.9,3634,129,129,0,108,0.8372093023255814,30.0,18,0.9930654925701712,0.2641848304189632,DataSense
+rf,42,False,diagnostic_simulated_proxy,none,0.5,7341,0,0,0,0,0.0,,0,1.0,0.3905503950619094,TON IoT
+rf,42,False,diagnostic_simulated_proxy,none,0.9,7341,0,0,0,0,0.0,,0,1.0,0.3905503950619094,TON IoT
+rf,42,False,diagnostic_simulated_proxy,rules,0.5,7341,0,0,0,0,0.0,,0,1.0,0.3905503950619094,TON IoT
+rf,42,False,diagnostic_simulated_proxy,rules,0.9,7341,0,0,0,0,0.0,,0,1.0,0.3905503950619094,TON IoT
+rf,42,False,diagnostic_simulated_proxy,classical,0.5,7341,0,0,0,0,0.0,,0,1.0,0.3905503950619094,TON IoT
+rf,42,False,diagnostic_simulated_proxy,classical,0.9,7341,0,0,0,0,0.0,,0,1.0,0.3905503950619094,TON IoT
+rf,42,False,diagnostic_simulated_proxy,qaoa,0.5,7341,0,0,0,0,0.0,,0,1.0,0.3905503950619094,TON IoT
+rf,42,False,diagnostic_simulated_proxy,qaoa,0.9,7341,0,0,0,0,0.0,,0,1.0,0.3905503950619094,TON IoT
+rf,43,False,diagnostic_simulated_proxy,none,0.5,7341,0,0,0,0,0.0,,0,1.0,0.3949059083900127,TON IoT
+rf,43,False,diagnostic_simulated_proxy,none,0.9,7341,0,0,0,0,0.0,,0,1.0,0.3949059083900127,TON IoT
+rf,43,False,diagnostic_simulated_proxy,rules,0.5,7341,0,0,0,0,0.0,,0,1.0,0.3949059083900127,TON IoT
+rf,43,False,diagnostic_simulated_proxy,rules,0.9,7341,0,0,0,0,0.0,,0,1.0,0.3949059083900127,TON IoT
+rf,43,False,diagnostic_simulated_proxy,classical,0.5,7341,0,0,0,0,0.0,,0,1.0,0.3949059083900127,TON IoT
+rf,43,False,diagnostic_simulated_proxy,classical,0.9,7341,0,0,0,0,0.0,,0,1.0,0.3949059083900127,TON IoT
+rf,43,False,diagnostic_simulated_proxy,qaoa,0.5,7341,0,0,0,0,0.0,,0,1.0,0.3949059083900127,TON IoT
+rf,43,False,diagnostic_simulated_proxy,qaoa,0.9,7341,0,0,0,0,0.0,,0,1.0,0.3949059083900127,TON IoT
+rf,44,False,diagnostic_simulated_proxy,none,0.5,7341,0,0,0,0,0.0,,0,1.0,0.3989687443222148,TON IoT
+rf,44,False,diagnostic_simulated_proxy,none,0.9,7341,0,0,0,0,0.0,,0,1.0,0.3989687443222148,TON IoT
+rf,44,False,diagnostic_simulated_proxy,rules,0.5,7341,0,0,0,0,0.0,,0,1.0,0.3989687443222148,TON IoT
+rf,44,False,diagnostic_simulated_proxy,rules,0.9,7341,0,0,0,0,0.0,,0,1.0,0.3989687443222148,TON IoT
+rf,44,False,diagnostic_simulated_proxy,classical,0.5,7341,0,0,0,0,0.0,,0,1.0,0.3989687443222148,TON IoT
+rf,44,False,diagnostic_simulated_proxy,classical,0.9,7341,0,0,0,0,0.0,,0,1.0,0.3989687443222148,TON IoT
+rf,44,False,diagnostic_simulated_proxy,qaoa,0.5,7341,0,0,0,0,0.0,,0,1.0,0.3989687443222148,TON IoT
+rf,44,False,diagnostic_simulated_proxy,qaoa,0.9,7341,0,0,0,0,0.0,,0,1.0,0.3989687443222148,TON IoT
+rf,45,False,diagnostic_simulated_proxy,none,0.5,7341,0,0,0,0,0.0,,0,1.0,0.392069431341227,TON IoT
+rf,45,False,diagnostic_simulated_proxy,none,0.9,7341,0,0,0,0,0.0,,0,1.0,0.392069431341227,TON IoT
+rf,45,False,diagnostic_simulated_proxy,rules,0.5,7341,0,0,0,0,0.0,,0,1.0,0.392069431341227,TON IoT
+rf,45,False,diagnostic_simulated_proxy,rules,0.9,7341,0,0,0,0,0.0,,0,1.0,0.392069431341227,TON IoT
+rf,45,False,diagnostic_simulated_proxy,classical,0.5,7341,0,0,0,0,0.0,,0,1.0,0.392069431341227,TON IoT
+rf,45,False,diagnostic_simulated_proxy,classical,0.9,7341,0,0,0,0,0.0,,0,1.0,0.392069431341227,TON IoT
+rf,45,False,diagnostic_simulated_proxy,qaoa,0.5,7341,0,0,0,0,0.0,,0,1.0,0.392069431341227,TON IoT
+rf,45,False,diagnostic_simulated_proxy,qaoa,0.9,7341,0,0,0,0,0.0,,0,1.0,0.392069431341227,TON IoT
+rf,46,False,diagnostic_simulated_proxy,none,0.5,7341,0,0,0,0,0.0,,0,1.0,0.3947903122327313,TON IoT
+rf,46,False,diagnostic_simulated_proxy,none,0.9,7341,0,0,0,0,0.0,,0,1.0,0.3947903122327313,TON IoT
+rf,46,False,diagnostic_simulated_proxy,rules,0.5,7341,0,0,0,0,0.0,,0,1.0,0.3947903122327313,TON IoT
+rf,46,False,diagnostic_simulated_proxy,rules,0.9,7341,0,0,0,0,0.0,,0,1.0,0.3947903122327313,TON IoT
+rf,46,False,diagnostic_simulated_proxy,classical,0.5,7341,0,0,0,0,0.0,,0,1.0,0.3947903122327313,TON IoT
+rf,46,False,diagnostic_simulated_proxy,classical,0.9,7341,0,0,0,0,0.0,,0,1.0,0.3947903122327313,TON IoT
+rf,46,False,diagnostic_simulated_proxy,qaoa,0.5,7341,0,0,0,0,0.0,,0,1.0,0.3947903122327313,TON IoT
+rf,46,False,diagnostic_simulated_proxy,qaoa,0.9,7341,0,0,0,0,0.0,,0,1.0,0.3947903122327313,TON IoT
+fed_gnn_non_iid_fedavg,42,False,diagnostic_simulated_proxy,none,0.5,7341,0,0,0,0,0.0,,0,1.0,0.4182162762233858,TON IoT
+fed_gnn_non_iid_fedavg,42,False,diagnostic_simulated_proxy,none,0.9,7341,0,0,0,0,0.0,,0,1.0,0.4182162762233858,TON IoT
+fed_gnn_non_iid_fedavg,42,False,diagnostic_simulated_proxy,rules,0.5,7341,465,463,2,219,0.4730021598272138,30.0,129,0.9873586704808494,0.3732718301138696,TON IoT
+fed_gnn_non_iid_fedavg,42,False,diagnostic_simulated_proxy,rules,0.9,7341,467,465,2,404,0.8688172043010752,30.0,43,0.9873041819915426,0.3352520744740852,TON IoT
+fed_gnn_non_iid_fedavg,42,False,diagnostic_simulated_proxy,classical,0.5,7341,465,463,2,219,0.4730021598272138,30.0,129,0.9873586704808494,0.3732718301138696,TON IoT
+fed_gnn_non_iid_fedavg,42,False,diagnostic_simulated_proxy,classical,0.9,7341,467,465,2,404,0.8688172043010752,30.0,43,0.9873041819915426,0.3352520744740852,TON IoT
+fed_gnn_non_iid_fedavg,42,False,diagnostic_simulated_proxy,qaoa,0.5,7341,465,463,2,219,0.4730021598272138,30.0,129,0.9873586704808494,0.3732718301138696,TON IoT
+fed_gnn_non_iid_fedavg,42,False,diagnostic_simulated_proxy,qaoa,0.9,7341,467,465,2,404,0.8688172043010752,30.0,43,0.9873041819915426,0.3352520744740852,TON IoT
+fed_gnn_non_iid_fedavg,43,False,diagnostic_simulated_proxy,none,0.5,7341,0,0,0,0,0.0,,0,1.0,0.4249955645469546,TON IoT
+fed_gnn_non_iid_fedavg,43,False,diagnostic_simulated_proxy,none,0.9,7341,0,0,0,0,0.0,,0,1.0,0.4249955645469546,TON IoT
+fed_gnn_non_iid_fedavg,43,False,diagnostic_simulated_proxy,rules,0.5,7341,445,445,0,194,0.4359550561797752,30.0,137,0.9878763111292628,0.3839000380286901,TON IoT
+fed_gnn_non_iid_fedavg,43,False,diagnostic_simulated_proxy,rules,0.9,7341,447,447,0,354,0.7919463087248322,30.0,73,0.987821822639956,0.350326174957655,TON IoT
+fed_gnn_non_iid_fedavg,43,False,diagnostic_simulated_proxy,classical,0.5,7341,445,445,0,194,0.4359550561797752,30.0,137,0.9878763111292628,0.3839000380286901,TON IoT
+fed_gnn_non_iid_fedavg,43,False,diagnostic_simulated_proxy,classical,0.9,7341,447,447,0,354,0.7919463087248322,30.0,73,0.987821822639956,0.350326174957655,TON IoT
+fed_gnn_non_iid_fedavg,43,False,diagnostic_simulated_proxy,qaoa,0.5,7341,445,445,0,194,0.4359550561797752,30.0,137,0.9878763111292628,0.3839000380286901,TON IoT
+fed_gnn_non_iid_fedavg,43,False,diagnostic_simulated_proxy,qaoa,0.9,7341,447,447,0,354,0.7919463087248322,30.0,73,0.987821822639956,0.350326174957655,TON IoT
+fed_gnn_non_iid_fedavg,44,False,diagnostic_simulated_proxy,none,0.5,7341,0,0,0,0,0.0,,0,1.0,0.4198062415085042,TON IoT
+fed_gnn_non_iid_fedavg,44,False,diagnostic_simulated_proxy,none,0.9,7341,0,0,0,0,0.0,,0,1.0,0.4198062415085042,TON IoT
+fed_gnn_non_iid_fedavg,44,False,diagnostic_simulated_proxy,rules,0.5,7341,381,381,0,191,0.5013123359580053,30.0,103,0.9896199427870748,0.380293899682434,TON IoT
+fed_gnn_non_iid_fedavg,44,False,diagnostic_simulated_proxy,rules,0.9,7341,384,384,0,331,0.8619791666666666,30.0,38,0.9895382100531148,0.3509651296877361,TON IoT
+fed_gnn_non_iid_fedavg,44,False,diagnostic_simulated_proxy,classical,0.5,7341,381,381,0,191,0.5013123359580053,30.0,103,0.9896199427870748,0.380293899682434,TON IoT
+fed_gnn_non_iid_fedavg,44,False,diagnostic_simulated_proxy,classical,0.9,7341,384,384,0,331,0.8619791666666666,30.0,38,0.9895382100531148,0.3509651296877361,TON IoT
+fed_gnn_non_iid_fedavg,44,False,diagnostic_simulated_proxy,qaoa,0.5,7341,381,381,0,191,0.5013123359580053,30.0,103,0.9896199427870748,0.380293899682434,TON IoT
+fed_gnn_non_iid_fedavg,44,False,diagnostic_simulated_proxy,qaoa,0.9,7341,384,384,0,331,0.8619791666666666,30.0,38,0.9895382100531148,0.3509651296877361,TON IoT
+fed_gnn_non_iid_fedavg,45,False,diagnostic_simulated_proxy,none,0.5,7341,0,0,0,0,0.0,,0,1.0,0.4199166095029125,TON IoT
+fed_gnn_non_iid_fedavg,45,False,diagnostic_simulated_proxy,none,0.9,7341,0,0,0,0,0.0,,0,1.0,0.4199166095029125,TON IoT
+fed_gnn_non_iid_fedavg,45,False,diagnostic_simulated_proxy,rules,0.5,7341,456,456,0,206,0.4517543859649123,30.0,144,0.987576624438076,0.3765893277177649,TON IoT
+fed_gnn_non_iid_fedavg,45,False,diagnostic_simulated_proxy,rules,0.9,7341,458,458,0,403,0.8799126637554585,30.0,32,0.9875221359487693,0.337304002518753,TON IoT
+fed_gnn_non_iid_fedavg,45,False,diagnostic_simulated_proxy,classical,0.5,7341,456,456,0,206,0.4517543859649123,30.0,144,0.987576624438076,0.3765893277177649,TON IoT
+fed_gnn_non_iid_fedavg,45,False,diagnostic_simulated_proxy,classical,0.9,7341,458,458,0,403,0.8799126637554585,30.0,32,0.9875221359487693,0.337304002518753,TON IoT
+fed_gnn_non_iid_fedavg,45,False,diagnostic_simulated_proxy,qaoa,0.5,7341,456,456,0,206,0.4517543859649123,30.0,144,0.987576624438076,0.3765893277177649,TON IoT
+fed_gnn_non_iid_fedavg,45,False,diagnostic_simulated_proxy,qaoa,0.9,7341,458,458,0,403,0.8799126637554585,30.0,32,0.9875221359487693,0.337304002518753,TON IoT
+fed_gnn_non_iid_fedavg,46,False,diagnostic_simulated_proxy,none,0.5,7341,0,0,0,0,0.0,,0,1.0,0.4158023565586355,TON IoT
+fed_gnn_non_iid_fedavg,46,False,diagnostic_simulated_proxy,none,0.9,7341,0,0,0,0,0.0,,0,1.0,0.4158023565586355,TON IoT
+fed_gnn_non_iid_fedavg,46,False,diagnostic_simulated_proxy,rules,0.5,7341,450,450,0,212,0.4711111111111111,30.0,133,0.9877400899059958,0.3709891616036508,TON IoT
+fed_gnn_non_iid_fedavg,46,False,diagnostic_simulated_proxy,rules,0.9,7341,451,451,0,378,0.8381374722838137,30.0,49,0.9877128456613424,0.3373059888267637,TON IoT
+fed_gnn_non_iid_fedavg,46,False,diagnostic_simulated_proxy,classical,0.5,7341,450,450,0,212,0.4711111111111111,30.0,133,0.9877400899059958,0.3709891616036508,TON IoT
+fed_gnn_non_iid_fedavg,46,False,diagnostic_simulated_proxy,classical,0.9,7341,451,451,0,378,0.8381374722838137,30.0,49,0.9877128456613424,0.3373059888267637,TON IoT
+fed_gnn_non_iid_fedavg,46,False,diagnostic_simulated_proxy,qaoa,0.5,7341,450,450,0,212,0.4711111111111111,30.0,133,0.9877400899059958,0.3709891616036508,TON IoT
+fed_gnn_non_iid_fedavg,46,False,diagnostic_simulated_proxy,qaoa,0.9,7341,451,451,0,378,0.8381374722838137,30.0,49,0.9877128456613424,0.3373059888267637,TON IoT
+fed_qgnn_non_iid_fedavg_ry,42,False,diagnostic_simulated_proxy,none,0.5,7341,0,0,0,0,0.0,,0,1.0,0.416450297571596,TON IoT
+fed_qgnn_non_iid_fedavg_ry,42,False,diagnostic_simulated_proxy,none,0.9,7341,0,0,0,0,0.0,,0,1.0,0.416450297571596,TON IoT
+fed_qgnn_non_iid_fedavg_ry,42,False,diagnostic_simulated_proxy,rules,0.5,7341,5,5,0,2,0.4,30.0,0,0.9998637787767334,0.4160489088837482,TON IoT
+fed_qgnn_non_iid_fedavg_ry,42,False,diagnostic_simulated_proxy,rules,0.9,7341,5,5,0,5,1.0,30.0,0,0.9998637787767334,0.4154468637595076,TON IoT
+fed_qgnn_non_iid_fedavg_ry,42,False,diagnostic_simulated_proxy,classical,0.5,7341,5,5,0,2,0.4,30.0,0,0.9998637787767334,0.4160489088837482,TON IoT
+fed_qgnn_non_iid_fedavg_ry,42,False,diagnostic_simulated_proxy,classical,0.9,7341,5,5,0,5,1.0,30.0,0,0.9998637787767334,0.4154468637595076,TON IoT
+fed_qgnn_non_iid_fedavg_ry,42,False,diagnostic_simulated_proxy,qaoa,0.5,7341,5,5,0,2,0.4,30.0,0,0.9998637787767334,0.4160489088837482,TON IoT
+fed_qgnn_non_iid_fedavg_ry,42,False,diagnostic_simulated_proxy,qaoa,0.9,7341,5,5,0,5,1.0,30.0,0,0.9998637787767334,0.4154468637595076,TON IoT
+fed_qgnn_non_iid_fedavg_ry,43,False,diagnostic_simulated_proxy,none,0.5,7341,0,0,0,0,0.0,,0,1.0,0.4191978648566917,TON IoT
+fed_qgnn_non_iid_fedavg_ry,43,False,diagnostic_simulated_proxy,none,0.9,7341,0,0,0,0,0.0,,0,1.0,0.4191978648566917,TON IoT
+fed_qgnn_non_iid_fedavg_ry,43,False,diagnostic_simulated_proxy,rules,0.5,7341,25,25,0,7,0.28,30.0,11,0.9993188938836672,0.417484563042266,TON IoT
+fed_qgnn_non_iid_fedavg_ry,43,False,diagnostic_simulated_proxy,rules,0.9,7341,25,25,0,12,0.48,30.0,11,0.9993188938836672,0.4161748107545688,TON IoT
+fed_qgnn_non_iid_fedavg_ry,43,False,diagnostic_simulated_proxy,classical,0.5,7341,25,25,0,7,0.28,30.0,11,0.9993188938836672,0.417484563042266,TON IoT
+fed_qgnn_non_iid_fedavg_ry,43,False,diagnostic_simulated_proxy,classical,0.9,7341,25,25,0,12,0.48,30.0,11,0.9993188938836672,0.4161748107545688,TON IoT
+fed_qgnn_non_iid_fedavg_ry,43,False,diagnostic_simulated_proxy,qaoa,0.5,7341,25,25,0,7,0.28,30.0,11,0.9993188938836672,0.417484563042266,TON IoT
+fed_qgnn_non_iid_fedavg_ry,43,False,diagnostic_simulated_proxy,qaoa,0.9,7341,25,25,0,12,0.48,30.0,11,0.9993188938836672,0.4161748107545688,TON IoT
+fed_qgnn_non_iid_fedavg_ry,44,False,diagnostic_simulated_proxy,none,0.5,7341,0,0,0,0,0.0,,0,1.0,0.4208566453174658,TON IoT
+fed_qgnn_non_iid_fedavg_ry,44,False,diagnostic_simulated_proxy,none,0.9,7341,0,0,0,0,0.0,,0,1.0,0.4208566453174658,TON IoT
+fed_qgnn_non_iid_fedavg_ry,44,False,diagnostic_simulated_proxy,rules,0.5,7341,0,0,0,0,0.0,,0,1.0,0.4208566453174658,TON IoT
+fed_qgnn_non_iid_fedavg_ry,44,False,diagnostic_simulated_proxy,rules,0.9,7341,0,0,0,0,0.0,,0,1.0,0.4208566453174658,TON IoT
+fed_qgnn_non_iid_fedavg_ry,44,False,diagnostic_simulated_proxy,classical,0.5,7341,0,0,0,0,0.0,,0,1.0,0.4208566453174658,TON IoT
+fed_qgnn_non_iid_fedavg_ry,44,False,diagnostic_simulated_proxy,classical,0.9,7341,0,0,0,0,0.0,,0,1.0,0.4208566453174658,TON IoT
+fed_qgnn_non_iid_fedavg_ry,44,False,diagnostic_simulated_proxy,qaoa,0.5,7341,0,0,0,0,0.0,,0,1.0,0.4208566453174658,TON IoT
+fed_qgnn_non_iid_fedavg_ry,44,False,diagnostic_simulated_proxy,qaoa,0.9,7341,0,0,0,0,0.0,,0,1.0,0.4208566453174658,TON IoT
+fed_qgnn_non_iid_fedavg_ry,45,False,diagnostic_simulated_proxy,none,0.5,7341,0,0,0,0,0.0,,0,1.0,0.4150710131122329,TON IoT
+fed_qgnn_non_iid_fedavg_ry,45,False,diagnostic_simulated_proxy,none,0.9,7341,0,0,0,0,0.0,,0,1.0,0.4150710131122329,TON IoT
+fed_qgnn_non_iid_fedavg_ry,45,False,diagnostic_simulated_proxy,rules,0.5,7341,25,25,0,5,0.2,30.0,3,0.99934613812832,0.4140593510945037,TON IoT
+fed_qgnn_non_iid_fedavg_ry,45,False,diagnostic_simulated_proxy,rules,0.9,7341,25,25,0,21,0.84,30.0,3,0.99934613812832,0.4107212856226519,TON IoT
+fed_qgnn_non_iid_fedavg_ry,45,False,diagnostic_simulated_proxy,classical,0.5,7341,25,25,0,5,0.2,30.0,3,0.99934613812832,0.4140593510945037,TON IoT
+fed_qgnn_non_iid_fedavg_ry,45,False,diagnostic_simulated_proxy,classical,0.9,7341,25,25,0,21,0.84,30.0,3,0.99934613812832,0.4107212856226519,TON IoT
+fed_qgnn_non_iid_fedavg_ry,45,False,diagnostic_simulated_proxy,qaoa,0.5,7341,25,25,0,5,0.2,30.0,3,0.99934613812832,0.4140593510945037,TON IoT
+fed_qgnn_non_iid_fedavg_ry,45,False,diagnostic_simulated_proxy,qaoa,0.9,7341,25,25,0,21,0.84,30.0,3,0.99934613812832,0.4107212856226519,TON IoT
+fed_qgnn_non_iid_fedavg_ry,46,False,diagnostic_simulated_proxy,none,0.5,7341,0,0,0,0,0.0,,0,1.0,0.4212834268547283,TON IoT
+fed_qgnn_non_iid_fedavg_ry,46,False,diagnostic_simulated_proxy,none,0.9,7341,0,0,0,0,0.0,,0,1.0,0.4212834268547283,TON IoT
+fed_qgnn_non_iid_fedavg_ry,46,False,diagnostic_simulated_proxy,rules,0.5,7341,2,2,0,1,0.5,30.0,0,0.9999455115106934,0.4210809564287963,TON IoT
+fed_qgnn_non_iid_fedavg_ry,46,False,diagnostic_simulated_proxy,rules,0.9,7341,2,2,0,1,0.5,30.0,0,0.9999455115106934,0.4210809564287963,TON IoT
+fed_qgnn_non_iid_fedavg_ry,46,False,diagnostic_simulated_proxy,classical,0.5,7341,2,2,0,1,0.5,30.0,0,0.9999455115106934,0.4210809564287963,TON IoT
+fed_qgnn_non_iid_fedavg_ry,46,False,diagnostic_simulated_proxy,classical,0.9,7341,2,2,0,1,0.5,30.0,0,0.9999455115106934,0.4210809564287963,TON IoT
+fed_qgnn_non_iid_fedavg_ry,46,False,diagnostic_simulated_proxy,qaoa,0.5,7341,2,2,0,1,0.5,30.0,0,0.9999455115106934,0.4210809564287963,TON IoT
+fed_qgnn_non_iid_fedavg_ry,46,False,diagnostic_simulated_proxy,qaoa,0.9,7341,2,2,0,1,0.5,30.0,0,0.9999455115106934,0.4210809564287963,TON IoT

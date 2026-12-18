@@ -1,0 +1,25 @@
+dataset,pair,operational_gate,noise_gate,min_ideal_f1,max_adapted_combined_drop,aer_gate,independent_confirmation,device_noise_verified,physical_qpu_ready,exploratory_pilot_screen
+DataSense,central_selected,False,False,0.6666666666666666,-0.04519774011299438,True,False,False,False,False
+DataSense,central_gated,False,False,0.8823529411764706,0.011065812463599278,True,False,False,False,False
+DataSense,central_direct,False,False,0.6666666666666666,-0.04519774011299438,True,False,False,False,False
+DataSense,iid_fedavg,False,False,0.9395348837209302,0.03568872987477634,True,False,False,False,False
+DataSense,iid_fedprox,False,False,0.9683257918552036,0.013942111699959292,True,False,False,False,False
+DataSense,iid_trust,False,False,0.9395348837209302,0.03568872987477634,True,False,False,False,False
+DataSense,non_iid_fedavg,False,False,0.9541284403669725,0.018844532606000497,True,False,False,False,False
+DataSense,non_iid_fedprox,False,False,0.7045454545454546,0.022464529689963264,True,False,False,False,False
+DataSense,non_iid_trust,False,False,0.972972972972973,0.018844532606000497,True,False,False,False,False
+DataSense,stress_fedavg,False,False,0.0,0.09664306320482559,True,False,False,False,False
+DataSense,stress_fedprox,False,False,0.631578947368421,0.19002050580997948,True,False,False,False,False
+DataSense,stress_trust,False,False,0.6272189349112426,0.05010989010989009,True,False,False,False,False
+TON IoT,central_selected,False,False,0.23076923076923078,0.2646649539713124,True,False,False,False,False
+TON IoT,central_gated,False,False,0.8383838383838383,0.03630050505050497,True,False,False,False,False
+TON IoT,central_direct,False,False,0.23076923076923078,0.2646649539713124,True,False,False,False,False
+TON IoT,iid_fedavg,False,False,0.47297297297297297,0.3126908396946565,True,False,False,False,False
+TON IoT,iid_fedprox,False,False,0.1774193548387097,0.12794384057971014,True,False,False,False,False
+TON IoT,iid_trust,False,False,0.47297297297297297,0.3126908396946565,True,False,False,False,False
+TON IoT,non_iid_fedavg,False,False,0.128,0.0304390243902439,True,False,False,False,False
+TON IoT,non_iid_fedprox,False,False,0.11290322580645161,0.357685009487666,True,False,False,False,False
+TON IoT,non_iid_trust,False,False,0.128,0.0304390243902439,True,False,False,False,False
+TON IoT,stress_fedavg,False,False,0.015748031496062992,0.14733025708635467,True,False,False,False,False
+TON IoT,stress_fedprox,False,False,0.04225352112676056,0.028554890989774262,True,False,False,False,False
+TON IoT,stress_trust,False,False,0.546583850931677,0.1829474872953134,True,False,False,False,False

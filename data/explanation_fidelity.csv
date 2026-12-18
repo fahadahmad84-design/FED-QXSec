@@ -1,0 +1,73 @@
+tag,k,arm,mean_abs_change,mean_score_drop,dataset
+fed_gnn_non_iid_fedavg,1,top,0.0002328837290406,0.0002282187342643,DataSense
+fed_gnn_non_iid_fedavg,1,random,1.4578457921743391e-05,1.4578457921743391e-05,DataSense
+fed_gnn_non_iid_fedavg,1,random,5.10411337018013e-06,5.10411337018013e-06,DataSense
+fed_gnn_non_iid_fedavg,1,random,3.725290298461914e-09,-3.725290298461914e-09,DataSense
+fed_gnn_non_iid_fedavg,1,random,5.122274160385132e-09,-5.122274160385132e-09,DataSense
+fed_gnn_non_iid_fedavg,1,random,1.862645149230957e-09,1.862645149230957e-09,DataSense
+fed_gnn_non_iid_fedavg,3,top,0.0004122643731534,0.0004061511717736,DataSense
+fed_gnn_non_iid_fedavg,3,random,5.061738193035126e-06,5.061738193035126e-06,DataSense
+fed_gnn_non_iid_fedavg,3,random,1.2341421097517014e-05,1.2341421097517014e-05,DataSense
+fed_gnn_non_iid_fedavg,3,random,1.088390126824379e-05,1.088390126824379e-05,DataSense
+fed_gnn_non_iid_fedavg,3,random,1.7517246305942535e-05,1.7512589693069458e-05,DataSense
+fed_gnn_non_iid_fedavg,3,random,0.0002561500295996,0.0002547036856412,DataSense
+fed_gnn_non_iid_fedavg,5,top,0.0020927805453538,0.0020927805453538,DataSense
+fed_gnn_non_iid_fedavg,5,random,2.420227974653244e-05,2.420227974653244e-05,DataSense
+fed_gnn_non_iid_fedavg,5,random,6.05359673500061e-09,-4.190951585769653e-09,DataSense
+fed_gnn_non_iid_fedavg,5,random,1.956196501851082e-05,1.9452068954706192e-05,DataSense
+fed_gnn_non_iid_fedavg,5,random,4.6426430344581604e-07,2.05356627702713e-07,DataSense
+fed_gnn_non_iid_fedavg,5,random,6.547197699546814e-07,6.547197699546814e-07,DataSense
+fed_qgnn_iid_fedavg_ry,1,top,0.0087719354778528,0.0076377424411475,DataSense
+fed_qgnn_iid_fedavg_ry,1,random,0.0004973392933607,-6.074085831642151e-06,DataSense
+fed_qgnn_iid_fedavg_ry,1,random,0.0001434097066521,-1.6656704246997833e-05,DataSense
+fed_qgnn_iid_fedavg_ry,1,random,1.0989606380462646e-07,1.1175870895385742e-08,DataSense
+fed_qgnn_iid_fedavg_ry,1,random,5.904585123062134e-07,1.862645149230957e-07,DataSense
+fed_qgnn_iid_fedavg_ry,1,random,2.076849341392517e-07,-5.8673322200775146e-08,DataSense
+fed_qgnn_iid_fedavg_ry,3,top,0.0843806788325309,0.0843328982591629,DataSense
+fed_qgnn_iid_fedavg_ry,3,random,0.0001529520377516,2.9103830456733704e-06,DataSense
+fed_qgnn_iid_fedavg_ry,3,random,0.0004010465927422,-1.4095567166805267e-06,DataSense
+fed_qgnn_iid_fedavg_ry,3,random,0.0002445317804813,4.4036656618118286e-05,DataSense
+fed_qgnn_iid_fedavg_ry,3,random,0.000966178253293,0.0006081601604819,DataSense
+fed_qgnn_iid_fedavg_ry,3,random,0.0024468004703521,0.0018021697178483,DataSense
+fed_qgnn_iid_fedavg_ry,5,top,0.2951793074607849,0.2951504588127136,DataSense
+fed_qgnn_iid_fedavg_ry,5,random,0.0012302384711802,0.0002268278039991,DataSense
+fed_qgnn_iid_fedavg_ry,5,random,5.881302058696747e-07,3.385357558727265e-07,DataSense
+fed_qgnn_iid_fedavg_ry,5,random,0.0009627677500247,-9.015947580337524e-05,DataSense
+fed_qgnn_iid_fedavg_ry,5,random,9.94163565337658e-05,2.86162830889225e-05,DataSense
+fed_qgnn_iid_fedavg_ry,5,random,2.805190160870552e-05,-3.15764918923378e-06,DataSense
+fed_gnn_non_iid_fedavg,1,top,5.075708031654358e-07,5.075708031654358e-07,TON IoT
+fed_gnn_non_iid_fedavg,1,random,9.313225746154783e-10,9.313225746154783e-10,TON IoT
+fed_gnn_non_iid_fedavg,1,random,1.6763806343078613e-08,1.6763806343078613e-08,TON IoT
+fed_gnn_non_iid_fedavg,1,random,9.313225746154783e-10,9.313225746154783e-10,TON IoT
+fed_gnn_non_iid_fedavg,1,random,1.862645149230957e-09,1.862645149230957e-09,TON IoT
+fed_gnn_non_iid_fedavg,1,random,6.5192580223083504e-09,6.5192580223083504e-09,TON IoT
+fed_gnn_non_iid_fedavg,3,top,0.0219599287956953,0.0219599287956953,TON IoT
+fed_gnn_non_iid_fedavg,3,random,2.0489096641540527e-08,2.0489096641540527e-08,TON IoT
+fed_gnn_non_iid_fedavg,3,random,3.8184225559234626e-08,3.8184225559234626e-08,TON IoT
+fed_gnn_non_iid_fedavg,3,random,1.862645149230957e-08,1.862645149230957e-08,TON IoT
+fed_gnn_non_iid_fedavg,3,random,5.238689482212067e-07,5.238689482212067e-07,TON IoT
+fed_gnn_non_iid_fedavg,3,random,3.0067749321460724e-06,3.0067749321460724e-06,TON IoT
+fed_gnn_non_iid_fedavg,5,top,0.1333581209182739,0.1333581209182739,TON IoT
+fed_gnn_non_iid_fedavg,5,random,6.51925802230835e-08,6.51925802230835e-08,TON IoT
+fed_gnn_non_iid_fedavg,5,random,5.587935447692871e-09,5.587935447692871e-09,TON IoT
+fed_gnn_non_iid_fedavg,5,random,4.456378519535065e-07,4.456378519535065e-07,TON IoT
+fed_gnn_non_iid_fedavg,5,random,3.8184225559234626e-08,3.8184225559234626e-08,TON IoT
+fed_gnn_non_iid_fedavg,5,random,1.30385160446167e-08,1.30385160446167e-08,TON IoT
+fed_qgnn_iid_fedavg_ry,1,top,0.1981939077377319,0.1981937289237976,TON IoT
+fed_qgnn_iid_fedavg_ry,1,random,0.0001602168194949,0.0001600575633347,TON IoT
+fed_qgnn_iid_fedavg_ry,1,random,6.11371360719204e-05,5.970383062958717e-05,TON IoT
+fed_qgnn_iid_fedavg_ry,1,random,6.299000233411789e-06,5.6265853345394135e-06,TON IoT
+fed_qgnn_iid_fedavg_ry,1,random,3.771856427192688e-07,3.632158041000366e-08,TON IoT
+fed_qgnn_iid_fedavg_ry,1,random,5.437526851892471e-06,3.749970346689224e-06,TON IoT
+fed_qgnn_iid_fedavg_ry,3,top,0.9145542979240416,0.914554238319397,TON IoT
+fed_qgnn_iid_fedavg_ry,3,random,0.0001517259515821,0.0001515331678092,TON IoT
+fed_qgnn_iid_fedavg_ry,3,random,0.0002107662148773,0.0002100230194628,TON IoT
+fed_qgnn_iid_fedavg_ry,3,random,0.0001730751246213,0.0001727230846881,TON IoT
+fed_qgnn_iid_fedavg_ry,3,random,0.4152774810791015,0.4152771234512329,TON IoT
+fed_qgnn_iid_fedavg_ry,3,random,0.1909779906272888,0.1909779906272888,TON IoT
+fed_qgnn_iid_fedavg_ry,5,top,0.9087849855422974,0.9087849855422974,TON IoT
+fed_qgnn_iid_fedavg_ry,5,random,0.0003803349100053,0.000376655254513,TON IoT
+fed_qgnn_iid_fedavg_ry,5,random,3.8806814700365067e-05,3.8073863834142685e-05,TON IoT
+fed_qgnn_iid_fedavg_ry,5,random,0.0300433877855539,0.0300433877855539,TON IoT
+fed_qgnn_iid_fedavg_ry,5,random,0.000378496479243,0.0003783865831792,TON IoT
+fed_qgnn_iid_fedavg_ry,5,random,1.538870856165886e-05,1.0197516530752182e-05,TON IoT

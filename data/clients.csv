@@ -1,0 +1,17 @@
+client,benign,attack,dataset,distribution
+0,2213,1482,DataSense,iid
+1,2201,1481,DataSense,iid
+2,2213,1494,DataSense,iid
+3,2189,1421,DataSense,iid
+0,2088,1142,DataSense,non_iid
+1,2320,1664,DataSense,non_iid
+2,2552,1670,DataSense,non_iid
+3,1856,1402,DataSense,non_iid
+0,13905,3764,TON IoT,iid
+1,13821,3834,TON IoT,iid
+2,13647,3756,TON IoT,iid
+3,13564,3682,TON IoT,iid
+0,10230,5853,TON IoT,non_iid
+1,21105,2571,TON IoT,non_iid
+2,17170,5408,TON IoT,non_iid
+3,6432,1204,TON IoT,non_iid
