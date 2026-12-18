@@ -1,9 +1,13 @@
-# FED-QXSec interactive pipeline update
+# FED-QXSec Professional Research Portal
 
-Replace root app.py in your existing FED-QXSec GitHub repository. Leave charts.py, simulator.py, data/, RESEARCH_SCOPE.md unchanged. Keep the existing .streamlit/config.toml or upload the included light theme file. The app uses Streamlit fragments and requires Streamlit 1.41 or later; if your requirements file is older, use the included requirements.txt. Reboot Streamlit if it does not automatically reload.
+1. Extract this update package.
+2. Replace the GitHub repository's root app.py and requirements.txt with the included files. Minimum Streamlit version is 1.45 (Material Symbols).
+3. Replace .streamlit/config.toml with the included theme. If GitHub does not show the hidden folder, create/edit the file at that exact path.
+4. Leave charts.py, simulator.py, RESEARCH_SCOPE.md and the entire data/ folder unchanged.
+5. Commit the changes; reboot the Streamlit app if it does not reload.
 
-Homepage: six cards above the 13-stage experimental evidence replay. Click Run replay; the current stage pulses, then the next stage is reviewed. Pause, resume and reset are supported. Click any stage to view its evidence even when not replaying. The stage detail has a separate dataset filter. During replay the dataset selection is fixed, so the logs are comparable. Changing pages pauses replay.
+The homepage now contains a separate button for Interactive Experimental Pipeline. The workspace presents a connected board and synchronized evidence inspector side by side. Use Run Replay, Pause and Reset. Choose replay speed before starting; select a module to pause and inspect its output. Dataset selection is fixed while a replay is in progress; Reset unlocks it. Charts are based on existing CSVs and each stage explains historical input, processing, output, interpretation and limitations. If no result exists (e.g. TON IoT physical sensor fusion), the workspace explicitly says so. The selected chart updates automatically when the replay advances.
 
-Replay reviews archived aggregate CSV rows, not new training, raw datasets, QPU jobs or full pipeline execution. The stage's scope remains implemented/simulated/partial/prototype after the animation ends. No AWS, Haiqu credentials or costs. The separate public quantum sandbox is synthetic.
+The new theme uses Times New Roman with serif fallback, cream/ivory backgrounds, ink navy and teal with muted red/gold accents. Native Material icons are used for each process. Displayed table headings are title cased, while downloadable CSV schemas are unchanged. The visual replay is not an actual model training or quantum hardware execution. No additional experiments or API credentials are required.
 
-Existing data files remain unchanged.
+Local validation exercised the page/stage logic and Plotly chart generation; actual Streamlit browser rendering is not tested in this environment.
